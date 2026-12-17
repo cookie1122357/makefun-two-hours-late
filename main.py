@@ -7,7 +7,7 @@ believable enough to send, ridiculous enough to land.
 import os
 
 LINE = (
-    "I'm so sorry, I woke up two hours late and have been negotiating "
+    "I'm so sorry — I woke up two hours late and have been negotiating "
     "with my alarm clock like it has legal counsel. Leaving now."
 )
 
